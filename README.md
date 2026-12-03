@@ -44,6 +44,8 @@ Playable Roll, with Mega Man 6 Power and Jet transformations via Tango, broom me
 
 GregarLink10 for the Honey Woman sprite sheet.
 
+KarakatoDzo for the Honey Woman ending sprite base.
+
 Yorkieyt and HANSUNGKEE for the Roll sprite sheet.
 
 Mega Man 8-bit Deathmatch and Megaman Maker projects for various sprites.
