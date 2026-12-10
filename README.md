@@ -50,6 +50,8 @@ Yorkieyt and HANSUNGKEE for the base Roll sprite sheet.
 
 Scot Eaton/BleuVII for the Tango Jet sprites.
 
+Mister Mike for the Bond Man sprite.
+
 Mega Man 8-bit Deathmatch and Megaman Maker projects for various sprites.
 
 If I have forgotten anyone, please let me know and I will make sure they are credited here.
