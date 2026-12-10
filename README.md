@@ -46,6 +46,8 @@ GregarLink10 for the Honey Woman sprite sheet.
 
 KarakatoDzo for the Honey Woman ending sprite base.
 
-Yorkieyt and HANSUNGKEE for the Roll sprite sheet.
+Yorkieyt and HANSUNGKEE for the base Roll sprite sheet.
+
+Scot Eaton/BleuVII for the Tango Jet sprites.
 
 Mega Man 8-bit Deathmatch and Megaman Maker projects for various sprites.
