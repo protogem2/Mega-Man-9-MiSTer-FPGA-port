@@ -36,7 +36,7 @@ Easily moddable streaming music system using wav files and a tracklist plain tex
 
 Bugtesting and fixes.
 
-Create simple ending sequences using existing assets for Proto Man, Bass, and Roll modes, utilizing dialogue from other Mega Man games or ancillary media (manga etc), that play before the credits sequence.
+Create simple cutscene and ending sequences using existing assets for Proto Man, Bass, and Roll modes utilizing dialogue from other Mega Man games or ancillary media (manga etc).
 
 
 
