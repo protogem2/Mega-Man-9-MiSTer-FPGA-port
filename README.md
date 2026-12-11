@@ -18,27 +18,21 @@ Playable Bass mode from Mega Man 10, with new graphics to interact with differen
 
 Upgraded Proto Man mode from the original game, now with his shop from Mega Man 10.
 
-All 3 new characters have access to Hero, Superhero, Special Stage, Time Attack, and Endless Attack modes with updated local record keeping.
+Playable Roll mode, based on Mega Man 6 (Jet adapter, Power adapter, MM6 charge shot, slide, broom melee), with shop.
+
+All 4 new characters have access to Hero, Superhero, Special Stage, Time Attack, and Endless Attack modes with updated local record keeping.
 
 W-tanks added to the shop.
 
 Easily moddable streaming music system using wav files and a tracklist plain text file with loop indicators and loop sample positions provided. This frees up all in game sound channels for sound effects.
 
-**Known/WIP issues:**
-
-Minor performance tweaks in the sound, music and graphics engines are needed.
-
-Bass and Charge/Slide Modes need more bugtesting to find less obvious bugs.
-
-Certain enemies do not play certain sound effects.
-
 **To do:**
 
 Bugtesting and fixes.
 
-Create simple ending sequences using existing assets for Bass and Proto Man modes; utilizing dialogue from other games or ancillary media (manga etc), that play before the credits sequence.
+Create simple ending sequences using existing assets for Proto Man, Bass, and Roll modes, utilizing dialogue from other Mega Man games or ancillary media (manga etc), that play before the credits sequence.
 
-Playable Roll, with Mega Man 6 Power and Jet transformations via Tango, broom melee, and Mega Man 6 charge shot and slide. 
+
 
 **Credits:**
 
