@@ -1,4 +1,4 @@
-# Mega Man 9 MiSTer FPGA port
+# Mega Man 9: MiSTer FPGA enhanced port
 
 A faithful port of Mega Man 9 to the MiSTer FPGA platform with added features, targeting 128mb single SDRAM setups (Dual RAM setup compatible), by myself and Omorty.
 
