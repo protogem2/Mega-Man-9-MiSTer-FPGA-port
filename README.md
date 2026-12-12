@@ -50,6 +50,8 @@ KarakatoDzo for the Honey Woman ending sprite base.
 
 Yorkieyt and HANSUNGKEE for the base Roll sprite sheet.
 
+Zynk Oxhyde for the title screen Roll artwork.
+
 Scot Eaton/BleuVII for the Tango Jet sprites.
 
 Mister Mike for the Bond Man sprite.
