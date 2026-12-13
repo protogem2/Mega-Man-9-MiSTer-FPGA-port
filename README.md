@@ -44,6 +44,8 @@ Implement Rush Super Adapter from Rockman/Mega Man 7 FC into Charge/Slide Mega M
 
 Capcom and it's staff over the years, for making the original Mega Man 9 and many other great games.
 
+Mend for Rockman 7FC resources.
+
 GregarLink10 for the Honey Woman sprite sheet.
 
 KarakatoDzo for the Honey Woman ending sprite base.
