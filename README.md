@@ -38,8 +38,6 @@ Bugtesting and fixes.
 
 Create simple cutscene and ending sequences using existing assets for Proto Man, Bass, and Roll modes utilizing dialogue from other Mega Man games or ancillary media (manga etc).
 
-Implement Rush Super Adapter from Rockman/Mega Man 7 FC into Charge/Slide Mega Man mode. 
-
 **Credits:**
 
 Capcom and it's staff over the years, for making the original Mega Man 9 and many other great games.
