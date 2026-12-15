@@ -58,7 +58,7 @@ Zynk Oxhyde for the title screen Roll artwork.
 
 Scot Eaton/BleuVII for the Tango Jet sprites.
 
-Sir Hoopsalot for Cold Man and Dynamo Man sprite sheets.
+Sir Hoopsalot for Rockman & Forte boss sprites.
 
 Mister Mike for the Bond Man sprite.
 
