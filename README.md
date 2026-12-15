@@ -44,9 +44,13 @@ Capcom and it's staff over the years, for making the original Mega Man 9 and man
 
 Mend for Rockman 7FC resources.
 
+Metalwario64 for excellent custom sprite work all around. 
+
 GregarLink10 for the Honey Woman sprite sheet.
 
 KarakatoDzo for the Honey Woman ending sprite base.
+
+IanDimas for Honey Woman cutscene base artwork.
 
 Yorkieyt and HANSUNGKEE for the base Roll sprite sheet.
 
