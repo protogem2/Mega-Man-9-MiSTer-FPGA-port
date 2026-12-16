@@ -68,6 +68,8 @@ Scot Eaton/BleuVII for the Tango Jet sprites.
 
 Sir Hoopsalot for Rockman & Forte boss sprites.
 
+MarshadowSlime for masked Oil Man sprite sheet.
+
 Mister Mike for the Bond Man sprite.
 
 Warner Movie for edited Rockman 7FC Bass sprite.
