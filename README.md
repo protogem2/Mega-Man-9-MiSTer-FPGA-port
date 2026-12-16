@@ -20,9 +20,11 @@ Upgraded Proto Man mode from the original game, now with his shop from Mega Man 
 
 Playable Roll mode, based on Mega Man 6 (Jet adapter, Power adapter, MM6 charge shot, slide, broom melee), with shop.
 
-All 4 new characters have access to Hero, Superhero, Special Stage, Time Attack, and Endless Attack modes with updated local record keeping.
+All 4 new characters have access to Hero, Superhero, Special Stage, Time Attack, and Endless Attack modes with updated local record keeping, and have their own story cutscenes and endings.
 
 A toggle to switch between between Hornet Man or Honey Woman (prototype version).
+
+Endless Attack mode EX: A toggleable option to add new content to endless attack mode from across the classic mega man series before Mega Man 9, all in 8-bit style.
 
 Charge shot sound dimming option/toggle.
 
@@ -36,7 +38,7 @@ Easily moddable streaming music system using wav files and a tracklist plain tex
 
 Bugtesting and fixes.
 
-Create simple cutscene and ending sequences using existing assets for Proto Man, Bass, and Roll modes utilizing dialogue from other Mega Man games or ancillary media (manga etc).
+
 
 **Credits:**
 
