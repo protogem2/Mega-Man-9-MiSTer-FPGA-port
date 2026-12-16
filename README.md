@@ -66,6 +66,8 @@ Sir Hoopsalot for Rockman & Forte boss sprites.
 
 Mister Mike for the Bond Man sprite.
 
+Warner Movie for edited Rockman 7FC Bass sprite.
+
 Mega Man 8-bit Deathmatch and Megaman Maker projects for various sprites.
 
 If I have forgotten anyone, please let me know and I will make sure they are credited here.
