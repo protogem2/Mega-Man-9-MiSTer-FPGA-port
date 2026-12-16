@@ -58,6 +58,8 @@ IanDimas for Honey Woman cutscene base artwork.
 
 Yorkieyt and HANSUNGKEE for the base Roll sprite sheet.
 
+Madaz-kun for the Roll jet ski/wave rider base sprite.
+
 Zynk Oxhyde for the title screen Roll artwork.
 
 Scot Eaton/BleuVII for the Tango Jet sprites.
