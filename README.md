@@ -38,7 +38,7 @@ Easily moddable streaming music system using wav files and a tracklist plain tex
 
 Bugtesting and fixes.
 
-
+Completely backport the completed enhanced game back to the original Wii for users who do not have access to a MiSTer FPGA system. 
 
 **Credits:**
 
