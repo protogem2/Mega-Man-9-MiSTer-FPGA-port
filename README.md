@@ -46,9 +46,13 @@ Capcom and it's staff over the years, for making the original Mega Man 9 and man
 
 Mend for Rockman 7FC resources.
 
+Mega Man Arena for sprite/music resources
+
+MM8BDM for sprite/music resources
+
 Wily Tower NES project for Genesis unit resources.
 
-Isabelle Chiming for 2A03 rendition of the Mega Man V(GB) boss track.
+Isabelle Chiming for 2A03 renditions of the Mega Man V(GB) tracks.
 
 Famitard for 2A03 renditions of other Mega Man boss themes. 
 
