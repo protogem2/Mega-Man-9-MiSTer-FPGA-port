@@ -16,7 +16,11 @@ Charge/Slide version of Mega Man separate from the Normal version with his own s
 
 Playable Bass mode from Mega Man 10, with new graphics to interact with different stage obstacles and enemies, including shield enemies. His shop is also implemented.
 
+Playable Rockman 7FC Bass with shop.
+
 Upgraded Proto Man mode from the original game, now with his shop from Mega Man 10.
+
+Playable Rockman 7FC Proto Man with shop.
 
 Playable Roll mode, based on Mega Man 6 (Jet adapter, Power adapter, MM6 charge shot, slide, broom melee), with shop.
 
@@ -52,9 +56,7 @@ MM8BDM for sprite/music resources
 
 Wily Tower NES project for Genesis unit resources.
 
-Isabelle Chiming for 2A03 renditions of the Mega Man V(GB) tracks.
-
-Famitard for 2A03 renditions of other Mega Man boss themes. 
+Isabelle Chiming, Triple Squid and Famitard for 2A03 music renditions. 
 
 Metalwario64 for excellent custom sprite work all around. 
 
