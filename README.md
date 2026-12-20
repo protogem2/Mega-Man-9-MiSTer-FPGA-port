@@ -1,6 +1,8 @@
 # Mega Man 9: MiSTer FPGA enhanced port
 
-A faithful port of Mega Man 9 to the MiSTer FPGA platform with added features, targeting 128mb single SDRAM setups (Dual RAM setup compatible), by myself and Omorty.
+A faithful port of Mega Man 9 to the MiSTer FPGA platform with many added features, targeting 128mb single SDRAM setups (Dual RAM setup compatible), by myself and Omorty.
+
+This project targets the ARM cpu and FPGA fabric on the DE10-Nano, and utilizes both. 
 
 **Mega Man is owned by Capcom, we own nothing.**
 
