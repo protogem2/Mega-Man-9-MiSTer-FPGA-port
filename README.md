@@ -6,7 +6,7 @@ This project targets the ARM cpu and FPGA fabric on the DE10-Nano, and utilizes 
 
 **Mega Man is owned by Capcom, we own nothing.**
 
-This project is fully LLM/AI coded, with about 150 hours of human QA so far by myself, Omorty, kandowontu, and others - and some custom spritework and soundtrack implementation done by myself.
+This project is fully LLM/AI coded, with about 200 hours of human QA so far by myself, Omorty, kandowontu, and others - and some custom spritework and soundtrack implementation done by myself.
 
 **Bug/issue reports welcome.**
 
