@@ -14,10 +14,6 @@ This project is fully LLM/AI coded, with about 200 hours of human QA so far by m
 
 Simultaneous 240p output from Analog I/O board, and 1080p output from HDMI port.
 
-Charge/Slide version of Mega Man separate from the Normal version with his own single player campaign.
-
-Playable Bass mode from Mega Man 10, with new graphics to interact with different stage obstacles and enemies, including shield enemies. His shop is also implemented.
-
 7 versions of Mega Man to pick from:
 
 Mega Man 1&2 (Normal/default mode for 9)
