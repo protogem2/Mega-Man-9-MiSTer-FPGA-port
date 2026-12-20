@@ -21,11 +21,17 @@ Playable Bass mode from Mega Man 10, with new graphics to interact with differen
 7 versions of Mega Man to pick from:
 
 Mega Man 1&2 (Normal/default mode for 9)
+
 Mega Man 3 - Slide, free moving Rush
+
 Mega Man 4 - MM4 charge, Wire, Balloon
+
 Mega Man 5 - MM5 charge, Super Arrow
+
 Mega Man 6 - MM6 charge, Jet Adapter, Power Adapter 
+
 Mega Man 7 - MM7 charge, Rush Super Adapter
+
 Mega Man 8 - MM8 charge, Mega Ball, Laser shot, Arrow shot (shop items)
 
 Upgraded Proto Man mode from the original game, now with his shop from Mega Man 10.
