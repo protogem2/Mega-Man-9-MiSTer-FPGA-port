@@ -60,6 +60,10 @@ Easily moddable streaming music system using wav files and a tracklist plain tex
 
 Bugtesting and fixes.
 
+Completely implement Endless Attack EX mode.
+
+Make one more mode for Mega Man, a true 1&2 mode with the 1/2/3/Magnet Beam items from the first and second games. The current 1&2 mode is only the regular campaign from 9 unchanged, it will be separated into "Normal" at the top of his character select list.
+
 Completely backport the completed enhanced game to the original Wii for users who do not have access to a MiSTer FPGA system. 
 
 **Credits:**
