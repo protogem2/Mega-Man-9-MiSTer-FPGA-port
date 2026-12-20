@@ -18,15 +18,25 @@ Charge/Slide version of Mega Man separate from the Normal version with his own s
 
 Playable Bass mode from Mega Man 10, with new graphics to interact with different stage obstacles and enemies, including shield enemies. His shop is also implemented.
 
-Playable Rockman 7FC Bass with shop.
+7 versions of Mega Man to pick from:
+
+Mega Man 1&2 (Normal/default mode for 9)
+Mega Man 3 - Slide, free moving Rush
+Mega Man 4 - MM4 charge, Wire, Balloon
+Mega Man 5 - MM5 charge, Super Arrow
+Mega Man 6 - MM6 charge, Jet Adapter, Power Adapter 
+Mega Man 7 - MM7 charge, Rush Super Adapter
+Mega Man 8 - MM8 charge, Mega Ball, Laser shot, Arrow shot (shop items)
 
 Upgraded Proto Man mode from the original game, now with his shop from Mega Man 10.
 
 Playable Rockman 7FC Proto Man with shop.
 
-Playable Roll mode, based on Mega Man 6 (Jet adapter, Power adapter, MM6 charge shot, slide, broom melee), with shop.
+Playable Rockman 7FC Bass with shop.
 
-All 4 new characters have access to Hero, Superhero, Special Stage, Time Attack, and Endless Attack modes with updated local record keeping, and have their own story cutscenes and endings.
+Playable Roll mode, based on Mega Man 6 (Jet adapter, Power adapter, MM6 charge shot, slide, broom melee). Comes equipped with Metal Blade standard, and has her own shop as well.
+
+All 12 characters have access to Hero, Superhero, Special Stage, Time Attack, and Endless Attack modes with updated local record keeping, and Proto Man/Bass/Roll have their own story cutscenes and endings.
 
 A toggle to switch between between Hornet Man or Honey Woman (prototype version).
 
