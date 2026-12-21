@@ -1,4 +1,4 @@
-# Mega Man 9: MiSTer FPGA enhanced port
+# Mega Man 9 EX: MiSTer FPGA enhanced port of Mega Man 9 for Wii (Wii backport coming soon)
 
 A faithful port of Mega Man 9 to the MiSTer FPGA platform with many added features, targeting 128mb single SDRAM setups (Dual RAM setup compatible), by myself and Omorty.
 
