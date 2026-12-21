@@ -62,7 +62,7 @@ Make one more mode for Mega Man, a true 1&2 mode with the 1/2/3/Magnet Beam item
 
 Completely backport the completed enhanced game to the original Wii for users who do not have access to a MiSTer FPGA system. 
 
-**Credits:**
+_**Credits:**_
 
 Capcom
 
