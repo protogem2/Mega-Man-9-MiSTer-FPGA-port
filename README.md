@@ -64,42 +64,62 @@ Completely backport the completed enhanced game to the original Wii for users wh
 
 **Credits:**
 
-Capcom and it's staff over the years, for making the original Mega Man 9 and many other great games.
+Capcom
 
-Mend for Rockman 7FC resources.
+Inti Creates
 
-Mega Man Arena for sprite/music resources
+**Projects:**
 
-MM8BDM for sprite/music resources
+Rockman 7FC
 
-Wily Tower NES project for Genesis unit resources.
+Rockman 8FC
 
-Isabelle Chiming, Triple Squid and Famitard for 2A03 music renditions. 
+Wily Tower NES
 
-Metalwario64 for excellent custom sprite work all around. 
+Mega Man 8-bit Deathmatch
 
-GregarLink10 for the Honey Woman sprite sheet.
+Mega Man Maker
 
-KarakatoDzo for the Honey Woman ending sprite base.
+Mega Man Arena
 
-IanDimas for Honey Woman cutscene base artwork.
+MM8BDM
 
-Yorkieyt and HANSUNGKEE for the base Roll sprite sheet.
+**Music:**
 
-Madaz-kun for the Roll jet ski/wave rider base sprite.
+MET
 
-Zynk Oxhyde for the title screen Roll artwork.
+Isabelle Chiming
 
-Scot Eaton/BleuVII for the Tango Jet sprites.
+Triple Squid
 
-Sir Hoopsalot for Rockman & Forte boss sprites.
+Famitard
 
-MarshadowSlime for masked Oil Man sprite sheet.
+**Graphics:**
 
-Mister Mike for the Bond Man sprite.
+Metalwario64 for excellent custom sprite work all around.
 
-Warner Movie for edited Rockman 7FC Bass sprite.
+GregarLink10
 
-Mega Man 8-bit Deathmatch and Megaman Maker projects for various sprites.
+KarakatoDzo
+
+IanDimas
+
+Yorkieyt
+
+HANSUNGKEE
+
+Madaz-kun
+
+Zynk Oxhyde
+
+Scot Eaton/BleuVII
+
+Sir Hoopsalot
+
+MarshadowSlime
+
+Mister Mike
+
+Warner Movie
 
 If I have forgotten anyone, please let me know and I will make sure they are credited here.
