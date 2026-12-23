@@ -14,7 +14,7 @@ This project is fully LLM/AI coded, with about 200 hours of human QA so far by m
 
 Simultaneous 240p output from Analog I/O board, and 1080p output from HDMI port.
 
-USB controller support and NES SNAC controller support.
+NES SNAC controller support, with the ability to operate the Mega Man 9 OSD menu with the SNAC controller. 
 
 7 versions of Mega Man to pick from:
 
