@@ -14,6 +14,8 @@ This project is fully LLM/AI coded, with about 200 hours of human QA so far by m
 
 Simultaneous 240p output from Analog I/O board, and 1080p output from HDMI port.
 
+USB controller support and NES SNAC controller support.
+
 7 versions of Mega Man to pick from:
 
 Mega Man 1&2 (Normal/default mode for 9)
